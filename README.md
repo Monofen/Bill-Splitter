@@ -1,8 +1,23 @@
-this is a bill splitting calculator. this has two different options to split bill: equal or custom.
-equal divide splits the total ammount equal between number of payers.
-custom divide splits and shows the total payed individually, total and who payes whom how much.
+# Bill Splitting Calculator
 
-to run this code:
-clone repo
-npm install
-npm run dev
+A simple bill splitting calculator that helps groups divide expenses easily. It supports two splitting modes: equal division and custom division.
+
+## Features
+
+- **Equal Divide:** Splits the total bill amount evenly across the number of payers.
+- **Custom Divide:** Splits the bill based on individual payments and displays:
+  - Total amount paid by each person
+  - Overall total bill
+  - Exact settlement breakdown (who pays whom and how much)
+
+## Getting Started
+
+To run this project locally, follow these steps:
+
+1. **Clone the repository:**
+   ```bash
+   git clone <repository-url>
+   cd <repository-folder>
+   npm install
+   npm run dev
+   ```
