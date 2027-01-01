@@ -1,4 +1,5 @@
 import { useState, useRef } from 'react';
+import './BillSplit.css'
 
 interface Transaction {
   from: string;

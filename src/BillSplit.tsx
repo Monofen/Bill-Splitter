@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import EqualSplit from './EqualSplit.tsx'
 import CustomSplit from './CustomSplit.tsx'
+import './BillSplit.css'
 
 function BillSplit() {
   const [splitType, setSplitType] = useState<'equal' | 'custom' | null>(null)

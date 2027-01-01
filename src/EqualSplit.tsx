@@ -1,4 +1,5 @@
 import {useState} from 'react'
+import './BillSplit.css'
 
 function EqualSplit() {
   const [amountPaid, setAmountPaid] = useState('')
